@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b10u35odhks7l"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ujanq"]
+top_radius = 5.602
+
+[node name="Node3D" type="Node3D" unique_id=817815639]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=499809638]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1301358685]
+mesh = SubResource("CylinderMesh_ujanq")
